@@ -19,7 +19,7 @@ document.addEventListener('DOMContentLoaded', () => {
    Dynamic Content Hydration (Powered by Admin Panel)
    -------------------------------------------------------------------------- */
 function applyDynamicSettings() {
-  const DATA_VERSION = 'v6.5';
+  const DATA_VERSION = 'v6.6';
   if (localStorage.getItem('warish_data_version') !== DATA_VERSION) {
     localStorage.removeItem('warish_projects');
     localStorage.setItem('warish_data_version', DATA_VERSION);
@@ -421,6 +421,24 @@ const projectsData = {
     ],
     image: 'assets/projects/icici-momentum-podcast.jpg',
     videoUrl: 'https://www.youtube.com/watch?v=zsVFrRN4idk',
+    startTime: 0
+  },
+  'macro-podcast-teaser': {
+    title: 'Macro Data Points — Podcast Teaser',
+    category: 'Podcast Teaser',
+    year: '2025–2026',
+    tag: 'Podcast Teaser • Opening Hook',
+    client: 'Finance & Macro Podcast',
+    role: 'Podcast Teaser Editing Only (Opening Hook, Motion Cards & Captions)',
+    desc: 'Edited the podcast teaser only for this episode — engineered to capture attention in the first seconds with macroeconomic data callout cards, dynamic picture-in-picture framing, and crisp sound pacing.',
+    topics: [
+      'Scope: Podcast teaser edit only (opening hook & cold open)',
+      'Clean macroeconomic motion-graphic data cards (GDP, Interest Rate, Inflation)',
+      'Kinetic subtitle emphasis and picture-in-picture speaker framing',
+      'Punchy sound pacing built to convert viewers into full-episode listeners'
+    ],
+    image: 'assets/projects/podcast-teaser.jpg',
+    videoUrl: 'https://www.youtube.com/watch?v=AZrOSMHGhck',
     startTime: 0
   },
   'shivohaam-kalki': {

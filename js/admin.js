@@ -113,6 +113,16 @@ const DEFAULT_PROJECTS = {
     desc: 'High-retention fund manager interview and behavioral investing podcast edited for ICICI Prudential AMC. Paced with dynamic multi-camera reaction timing, momentum market graphics, and engaging conversational structure.',
     videoUrl: 'https://www.youtube.com/watch?v=zsVFrRN4idk'
   },
+  'macro-podcast-teaser': {
+    title: 'Macro Data Points — Podcast Teaser',
+    category: 'Podcast Teaser',
+    year: '2025–2026',
+    tag: 'Podcast Teaser • Opening Hook',
+    client: 'Finance & Macro Podcast',
+    role: 'Podcast Teaser Editing Only (Opening Hook, Motion Cards & Captions)',
+    desc: 'Edited the podcast teaser only for this episode — engineered to capture attention in the first seconds with macroeconomic data callout cards, dynamic picture-in-picture framing, and crisp sound pacing.',
+    videoUrl: 'https://www.youtube.com/watch?v=AZrOSMHGhck'
+  },
   'shivohaam-kalki': {
     title: 'KALKI आ चुके हैं — 2032 में Satyug शुरू होगा',
     category: 'Podcast Mastercut',
