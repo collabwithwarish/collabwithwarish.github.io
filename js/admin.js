@@ -73,14 +73,14 @@ const DEFAULT_PROJECTS = {
     desc: 'AI-generated mutual fund commercial created for Capitalmind. Crafted end-to-end from visual storyboarding and AI clip generation to seamless transitions, music scoring, and immersive sound design.',
     videoUrl: 'https://www.youtube.com/watch?v=E_XRhK1ViBI'
   },
-  'capitalmind-ai-ad-2': {
-    title: 'Capitalmind Mutual Fund — AI Brand Commercial',
+  'sahayaak-india-ai-ad': {
+    title: 'Sahayaak India — AI Brand Commercial',
     category: 'AI Videos',
     year: '2025–2026',
     tag: 'AI Commercial Ad',
-    client: 'Capitalmind Mutual Fund',
+    client: 'Sahayaak India',
     role: 'AI Clip Generation, Storyboard, Transitions, Music & Sound Design',
-    desc: 'Story-driven AI-generated mutual fund commercial created for Capitalmind. Executed end-to-end across storyboarding, AI clip generation, seamless scene transitions, music scoring, and immersive sound design.',
+    desc: 'Story-driven AI-generated brand commercial created for Sahayaak India. Executed end-to-end across storyboarding, AI clip generation, seamless scene transitions, music scoring, and immersive sound design.',
     videoUrl: 'https://www.youtube.com/watch?v=dGe3vqXYVX0'
   },
   'invesco-smallcap-ai': {

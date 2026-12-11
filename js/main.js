@@ -19,7 +19,7 @@ document.addEventListener('DOMContentLoaded', () => {
    Dynamic Content Hydration (Powered by Admin Panel)
    -------------------------------------------------------------------------- */
 function applyDynamicSettings() {
-  const DATA_VERSION = 'v6.4';
+  const DATA_VERSION = 'v6.5';
   if (localStorage.getItem('warish_data_version') !== DATA_VERSION) {
     localStorage.removeItem('warish_projects');
     localStorage.setItem('warish_data_version', DATA_VERSION);
@@ -351,21 +351,21 @@ const projectsData = {
     videoUrl: 'https://www.youtube.com/watch?v=E_XRhK1ViBI',
     startTime: 0
   },
-  'capitalmind-ai-ad-2': {
-    title: 'Capitalmind Mutual Fund — AI Brand Commercial',
+  'sahayaak-india-ai-ad': {
+    title: 'Sahayaak India — AI Brand Commercial',
     category: 'AI Videos',
     year: '2025–2026',
     tag: 'AI Commercial Ad',
-    client: 'Capitalmind Mutual Fund',
+    client: 'Sahayaak India',
     role: 'AI Clip Generation, Storyboard, Transitions, Music & Sound Design',
-    desc: 'Story-driven AI-generated mutual fund commercial created for Capitalmind. Executed end-to-end across storyboarding, AI clip generation, seamless scene transitions, music scoring, and immersive sound design.',
+    desc: 'Story-driven AI-generated brand commercial created for Sahayaak India. Executed end-to-end across storyboarding, AI clip generation, seamless scene transitions, music scoring, and immersive sound design.',
     topics: [
       'Narrative storyboarding and emotional commercial pacing',
-      'AI video clip generation tailored for Capitalmind Mutual Fund',
+      'AI video clip generation tailored for Sahayaak India',
       'Seamless visual transitions and rhythmic scene flow',
       'Music selection and atmospheric sound design mastering'
     ],
-    image: 'assets/projects/capitalmind-ai-ad-2.jpg',
+    image: 'assets/projects/sahayaak-india-ai-ad.jpg',
     videoUrl: 'https://www.youtube.com/watch?v=dGe3vqXYVX0',
     startTime: 0
   },
