@@ -19,7 +19,7 @@ document.addEventListener('DOMContentLoaded', () => {
    Dynamic Content Hydration (Powered by Admin Panel)
    -------------------------------------------------------------------------- */
 function applyDynamicSettings() {
-  const DATA_VERSION = 'v6.6';
+  const DATA_VERSION = 'v6.7';
   if (localStorage.getItem('warish_data_version') !== DATA_VERSION) {
     localStorage.removeItem('warish_projects');
     localStorage.setItem('warish_data_version', DATA_VERSION);
@@ -367,6 +367,24 @@ const projectsData = {
     ],
     image: 'assets/projects/sahayaak-india-ai-ad.jpg',
     videoUrl: 'https://www.youtube.com/watch?v=dGe3vqXYVX0',
+    startTime: 0
+  },
+  'compounding-chacha-ai': {
+    title: 'The Rule of 72 — Compounding Chacha',
+    category: 'AI Videos',
+    year: '2025–2026',
+    tag: 'AI Creator • Financial Literacy',
+    client: 'Compounding Chacha',
+    role: 'AI Character Video Editing, Motion Typography & Sound Design',
+    desc: 'AI creator production for Compounding Chacha explaining how the Rule of 72 works for everyday investors. Combined AI character storytelling with clean kinetic math graphics and punchy short-form pacing.',
+    topics: [
+      'AI persona storytelling for financial education (Compounding Chacha)',
+      'Kinetic math callouts breaking down the Rule of 72 clearly',
+      'High-retention vertical editing and visual emphasis',
+      'Clean voice clarity and sound effects layering'
+    ],
+    image: 'assets/projects/compounding-chacha-ai.jpg',
+    videoUrl: 'https://www.youtube.com/watch?v=TzeWS7R1woI',
     startTime: 0
   },
   'invesco-smallcap-ai': {

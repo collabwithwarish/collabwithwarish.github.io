@@ -83,6 +83,16 @@ const DEFAULT_PROJECTS = {
     desc: 'Story-driven AI-generated brand commercial created for Sahayaak India. Executed end-to-end across storyboarding, AI clip generation, seamless scene transitions, music scoring, and immersive sound design.',
     videoUrl: 'https://www.youtube.com/watch?v=dGe3vqXYVX0'
   },
+  'compounding-chacha-ai': {
+    title: 'The Rule of 72 — Compounding Chacha',
+    category: 'AI Videos',
+    year: '2025–2026',
+    tag: 'AI Creator • Financial Literacy',
+    client: 'Compounding Chacha',
+    role: 'AI Character Video Editing, Motion Typography & Sound Design',
+    desc: 'AI creator production for Compounding Chacha explaining how the Rule of 72 works for everyday investors. Combined AI character storytelling with clean kinetic math graphics and punchy short-form pacing.',
+    videoUrl: 'https://www.youtube.com/watch?v=TzeWS7R1woI'
+  },
   'invesco-smallcap-ai': {
     title: 'Small-Cap Stocks: Opportunity or Risk?',
     category: 'AI Videos',
