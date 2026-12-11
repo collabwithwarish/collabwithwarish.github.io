@@ -19,7 +19,7 @@ document.addEventListener('DOMContentLoaded', () => {
    Dynamic Content Hydration (Powered by Admin Panel)
    -------------------------------------------------------------------------- */
 function applyDynamicSettings() {
-  const DATA_VERSION = 'v6.3';
+  const DATA_VERSION = 'v6.4';
   if (localStorage.getItem('warish_data_version') !== DATA_VERSION) {
     localStorage.removeItem('warish_projects');
     localStorage.setItem('warish_data_version', DATA_VERSION);
@@ -349,6 +349,24 @@ const projectsData = {
     ],
     image: 'assets/projects/capitalmind-ai-ad.jpg',
     videoUrl: 'https://www.youtube.com/watch?v=E_XRhK1ViBI',
+    startTime: 0
+  },
+  'capitalmind-ai-ad-2': {
+    title: 'Capitalmind Mutual Fund — AI Brand Commercial',
+    category: 'AI Videos',
+    year: '2025–2026',
+    tag: 'AI Commercial Ad',
+    client: 'Capitalmind Mutual Fund',
+    role: 'AI Clip Generation, Storyboard, Transitions, Music & Sound Design',
+    desc: 'Story-driven AI-generated mutual fund commercial created for Capitalmind. Executed end-to-end across storyboarding, AI clip generation, seamless scene transitions, music scoring, and immersive sound design.',
+    topics: [
+      'Narrative storyboarding and emotional commercial pacing',
+      'AI video clip generation tailored for Capitalmind Mutual Fund',
+      'Seamless visual transitions and rhythmic scene flow',
+      'Music selection and atmospheric sound design mastering'
+    ],
+    image: 'assets/projects/capitalmind-ai-ad-2.jpg',
+    videoUrl: 'https://www.youtube.com/watch?v=dGe3vqXYVX0',
     startTime: 0
   },
   'invesco-smallcap-ai': {
