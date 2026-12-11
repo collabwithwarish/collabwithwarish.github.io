@@ -19,7 +19,7 @@ document.addEventListener('DOMContentLoaded', () => {
    Dynamic Content Hydration (Powered by Admin Panel)
    -------------------------------------------------------------------------- */
 function applyDynamicSettings() {
-  const DATA_VERSION = 'v6.2';
+  const DATA_VERSION = 'v6.3';
   if (localStorage.getItem('warish_data_version') !== DATA_VERSION) {
     localStorage.removeItem('warish_projects');
     localStorage.setItem('warish_data_version', DATA_VERSION);
@@ -331,6 +331,24 @@ const projectsData = {
     ],
     image: 'assets/projects/icici-july-markets.jpg',
     videoUrl: 'https://www.youtube.com/watch?v=Kwonirv2Jpg',
+    startTime: 0
+  },
+  'capitalmind-ai-ad': {
+    title: 'Why You Should Switch to Capitalmind for Your Investments',
+    category: 'AI Videos',
+    year: '2025–2026',
+    tag: 'AI Commercial Ad',
+    client: 'Capitalmind Mutual Fund',
+    role: 'AI Clip Generation, Storyboard, Transitions, Music & Sound Design',
+    desc: 'AI-generated mutual fund commercial created for Capitalmind. Crafted end-to-end from visual storyboarding and AI clip generation to seamless transitions, music scoring, and immersive sound design.',
+    topics: [
+      'Visual storyboarding and narrative ad architecture',
+      'AI video clip generation tailored for Capitalmind Mutual Fund',
+      'Seamless scene transitions and high-retention commercial pacing',
+      'Music selection and atmospheric sound design mastering'
+    ],
+    image: 'assets/projects/capitalmind-ai-ad.jpg',
+    videoUrl: 'https://www.youtube.com/watch?v=E_XRhK1ViBI',
     startTime: 0
   },
   'invesco-smallcap-ai': {

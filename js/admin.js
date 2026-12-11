@@ -63,6 +63,16 @@ const DEFAULT_PROJECTS = {
     desc: 'Macroeconomic analysis and sector performance breakdown edited for ICICI Prudential Mutual Fund. Institutional data graphics, bond yield tracking, and clear narrative clarity.',
     videoUrl: 'https://www.youtube.com/watch?v=Kwonirv2Jpg'
   },
+  'capitalmind-ai-ad': {
+    title: 'Why You Should Switch to Capitalmind for Your Investments',
+    category: 'AI Videos',
+    year: '2025–2026',
+    tag: 'AI Commercial Ad',
+    client: 'Capitalmind Mutual Fund',
+    role: 'AI Clip Generation, Storyboard, Transitions, Music & Sound Design',
+    desc: 'AI-generated mutual fund commercial created for Capitalmind. Crafted end-to-end from visual storyboarding and AI clip generation to seamless transitions, music scoring, and immersive sound design.',
+    videoUrl: 'https://www.youtube.com/watch?v=E_XRhK1ViBI'
+  },
   'invesco-smallcap-ai': {
     title: 'Small-Cap Stocks: Opportunity or Risk?',
     category: 'AI Videos',
