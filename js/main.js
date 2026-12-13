@@ -19,7 +19,7 @@ document.addEventListener('DOMContentLoaded', () => {
    Dynamic Content Hydration (Powered by Admin Panel)
    -------------------------------------------------------------------------- */
 function applyDynamicSettings() {
-  const DATA_VERSION = 'v6.7';
+  const DATA_VERSION = 'v6.8';
   if (localStorage.getItem('warish_data_version') !== DATA_VERSION) {
     localStorage.removeItem('warish_projects');
     localStorage.setItem('warish_data_version', DATA_VERSION);
@@ -367,6 +367,24 @@ const projectsData = {
     ],
     image: 'assets/projects/sahayaak-india-ai-ad.jpg',
     videoUrl: 'https://www.youtube.com/watch?v=dGe3vqXYVX0',
+    startTime: 0
+  },
+  'sahayaak-india-ai-ad-2': {
+    title: "How to Care for Your Parents When You're Thousands of Miles Away",
+    category: 'AI Videos',
+    year: '2025–2026',
+    tag: 'AI Commercial Ad',
+    client: 'Sahayaak India',
+    role: 'AI Video Production, Storyboarding, Pacing & Sound Design',
+    desc: 'Emotional AI brand commercial created for Sahayaak India, crafted to connect with NRIs caring for aging parents from abroad through realistic AI visual synthesis, seamless transitions, and immersive sound design.',
+    topics: [
+      'Emotional narrative framing tailored for NRI families',
+      'AI-generated commercial visual synthesis and character continuity',
+      'Seamless scene transitions and caption pacing',
+      'Atmospheric music scoring and sound design'
+    ],
+    image: 'assets/projects/sahayaak-india-ai-ad-2.jpg',
+    videoUrl: 'https://www.youtube.com/watch?v=M7yjfW1HbsM',
     startTime: 0
   },
   'compounding-chacha-ai': {

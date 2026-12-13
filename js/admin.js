@@ -83,6 +83,16 @@ const DEFAULT_PROJECTS = {
     desc: 'Story-driven AI-generated brand commercial created for Sahayaak India. Executed end-to-end across storyboarding, AI clip generation, seamless scene transitions, music scoring, and immersive sound design.',
     videoUrl: 'https://www.youtube.com/watch?v=dGe3vqXYVX0'
   },
+  'sahayaak-india-ai-ad-2': {
+    title: "How to Care for Your Parents When You're Thousands of Miles Away",
+    category: 'AI Videos',
+    year: '2025–2026',
+    tag: 'AI Commercial Ad',
+    client: 'Sahayaak India',
+    role: 'AI Video Production, Storyboarding, Pacing & Sound Design',
+    desc: 'Emotional AI brand commercial created for Sahayaak India, crafted to connect with NRIs caring for aging parents from abroad through realistic AI visual synthesis, seamless transitions, and immersive sound design.',
+    videoUrl: 'https://www.youtube.com/watch?v=M7yjfW1HbsM'
+  },
   'compounding-chacha-ai': {
     title: 'The Rule of 72 — Compounding Chacha',
     category: 'AI Videos',
