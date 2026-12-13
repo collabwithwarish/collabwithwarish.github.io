@@ -19,7 +19,7 @@ document.addEventListener('DOMContentLoaded', () => {
    Dynamic Content Hydration (Powered by Admin Panel)
    -------------------------------------------------------------------------- */
 function applyDynamicSettings() {
-  const DATA_VERSION = 'v6.9';
+  const DATA_VERSION = 'v7.0';
   if (localStorage.getItem('warish_data_version') !== DATA_VERSION) {
     localStorage.removeItem('warish_projects');
     localStorage.setItem('warish_data_version', DATA_VERSION);
@@ -403,6 +403,24 @@ const projectsData = {
     ],
     image: 'assets/projects/sahayaak-india-ai-ad-3.jpg',
     videoUrl: 'https://www.youtube.com/watch?v=tHRmEWHXfEk',
+    startTime: 0
+  },
+  'sahayaak-india-ai-ad-4': {
+    title: 'Sahayaak India — AI Video Ad (Parents Connect)',
+    category: 'AI Videos',
+    year: '2025–2026',
+    tag: 'AI Commercial Ad',
+    client: 'Sahayaak India',
+    role: 'AI Video Production, Storyboarding, Transitions & Sound Design',
+    desc: 'Story-driven AI commercial produced for Sahayaak India, highlighting long-distance family care through photorealistic AI visuals, smooth transitions, music selection, and immersive sound design.',
+    topics: [
+      'AI-generated commercial storytelling for Sahayaak India',
+      'Cohesive visual storyboarding and realistic frame pacing',
+      'Seamless scene transitions and dialogue clarity',
+      'Music selection and atmospheric sound design'
+    ],
+    image: 'assets/projects/sahayaak-india-ai-ad-4.jpg',
+    videoUrl: 'https://www.youtube.com/watch?v=ah5dDICNHQk',
     startTime: 0
   },
   'compounding-chacha-ai': {
