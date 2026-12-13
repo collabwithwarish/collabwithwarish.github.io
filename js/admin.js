@@ -93,6 +93,16 @@ const DEFAULT_PROJECTS = {
     desc: 'Emotional AI brand commercial created for Sahayaak India, crafted to connect with NRIs caring for aging parents from abroad through realistic AI visual synthesis, seamless transitions, and immersive sound design.',
     videoUrl: 'https://www.youtube.com/watch?v=M7yjfW1HbsM'
   },
+  'sahayaak-india-ai-ad-3': {
+    title: 'Sahayaak India — Eldercare AI Brand Film',
+    category: 'AI Videos',
+    year: '2025–2026',
+    tag: 'AI Commercial Ad',
+    client: 'Sahayaak India',
+    role: 'AI Video Production, Storyboarding, Transitions & Sound Design',
+    desc: 'Emotional AI commercial film produced for Sahayaak India, pairing expressive AI character visuals with story-first pacing, subtle transitions, and atmospheric sound design.',
+    videoUrl: 'https://www.youtube.com/watch?v=tHRmEWHXfEk'
+  },
   'compounding-chacha-ai': {
     title: 'The Rule of 72 — Compounding Chacha',
     category: 'AI Videos',

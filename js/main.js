@@ -19,7 +19,7 @@ document.addEventListener('DOMContentLoaded', () => {
    Dynamic Content Hydration (Powered by Admin Panel)
    -------------------------------------------------------------------------- */
 function applyDynamicSettings() {
-  const DATA_VERSION = 'v6.8';
+  const DATA_VERSION = 'v6.9';
   if (localStorage.getItem('warish_data_version') !== DATA_VERSION) {
     localStorage.removeItem('warish_projects');
     localStorage.setItem('warish_data_version', DATA_VERSION);
@@ -385,6 +385,24 @@ const projectsData = {
     ],
     image: 'assets/projects/sahayaak-india-ai-ad-2.jpg',
     videoUrl: 'https://www.youtube.com/watch?v=M7yjfW1HbsM',
+    startTime: 0
+  },
+  'sahayaak-india-ai-ad-3': {
+    title: 'Sahayaak India — Eldercare AI Brand Film',
+    category: 'AI Videos',
+    year: '2025–2026',
+    tag: 'AI Commercial Ad',
+    client: 'Sahayaak India',
+    role: 'AI Video Production, Storyboarding, Transitions & Sound Design',
+    desc: 'Emotional AI commercial film produced for Sahayaak India, pairing expressive AI character visuals with story-first pacing, subtle transitions, and atmospheric sound design.',
+    topics: [
+      'Story-driven AI commercial crafted for Sahayaak India',
+      'Expressive AI visual generation and emotional shot continuity',
+      'Seamless scene transitions and subtitle timing',
+      'Atmospheric score layering and sound design mastering'
+    ],
+    image: 'assets/projects/sahayaak-india-ai-ad-3.jpg',
+    videoUrl: 'https://www.youtube.com/watch?v=tHRmEWHXfEk',
     startTime: 0
   },
   'compounding-chacha-ai': {
